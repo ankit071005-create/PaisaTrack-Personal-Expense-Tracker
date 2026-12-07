@@ -181,16 +181,14 @@ All data is stored locally in the `data/` directory (created automatically on fi
 
 ## Team Members (Group of 6)
 
-> *Update placeholders with your actual team names and roll numbers before final submission.*
-
 | # | Student Name | Roll Number | Primary Module / Responsibility |
 | :-: | :--- | :--- | :--- |
-| 1 | `[Member 1 - Team Lead]` | `[Roll No. 1]` | Project Planning, Requirements & Core Architecture |
-| 2 | `[Member 2]` | `[Roll No. 2]` | Domain Models, OOP Hierarchy & Custom Exceptions |
-| 3 | `[Member 3]` | `[Roll No. 3]` | CSV Persistence Layer & Transaction Management Service |
-| 4 | `[Member 4]` | `[Roll No. 4]` | Main Swing Frame, Theme & Dashboard UI |
-| 5 | `[Member 5]` | `[Roll No. 5]` | Budgets, Reports & Java 2D Custom Charts |
-| 6 | `[Member 6]` | `[Roll No. 6]` | Automated Testing, Documentation, PPT & Demo Prep |
+| 1 | Ankit Kumar | 2025UIT3150 | Project Planning, Requirements & Core Architecture |
+| 2 | Daksh Dhanda | 2025UIT3146 | Domain Models, OOP Hierarchy & Custom Exceptions |
+| 3 | Ankit Singh | 2025UIT3128 | CSV Persistence Layer & Transaction Management Service |
+| 4 | Priyansh Ghunawat | 2025UIT3144 | Main Swing Frame, Theme & Dashboard UI |
+| 5 | Anuj Ruhal | 2025UIT3142 | Budgets, Reports & Java 2D Custom Charts |
+| 6 | Tanish Malhotra | 2025UIT3340 | Automated Testing, Documentation, PPT & Demo Prep |
 
 ---
 

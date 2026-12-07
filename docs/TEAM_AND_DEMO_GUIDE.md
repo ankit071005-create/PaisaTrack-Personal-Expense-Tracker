@@ -2,18 +2,18 @@
 
 ---
 
-## 1. Six-Member Team Contribution Table (Template)
+## 1. Six-Member Team Contribution Table
 
-> **Important:** Replace `[Member Name]` and `[Roll No.]` with your actual teammate details and confirm each member's contribution before submitting.
+> *Confirm each member's contribution statement with your group before final evaluation.*
 
 | # | Name | Roll Number | Assigned Area | Specific Deliverables |
 | :-: | :--- | :--- | :--- | :--- |
-| 1 | `[Member 1 Name]` | `[Roll No. 1]` | Project Planning & Requirements | Problem definition, scope, evaluation alignment, coordination |
-| 2 | `[Member 2 Name]` | `[Roll No. 2]` | Java Models & OOP Architecture | `Identifiable`, `CsvSerializable`, `FinancialRecord`, `Transaction`, `IncomeTransaction`, `ExpenseTransaction`, `Category`, `Budget`, `exception/` |
-| 3 | `[Member 3 Name]` | `[Roll No. 3]` | Transaction Management & Storage | `CsvUtils`, `AbstractCsvRepository`, `TransactionCsvRepository`, `TransactionService`, `CategoryService`, CSV Export |
-| 4 | `[Member 4 Name]` | `[Roll No. 4]` | GUI & Dashboard | `Theme`, `MainFrame`, `SidebarButton`, `RoundedPanel`, `SummaryCard`, `DashboardPanel`, `TransactionsPanel`, `TransactionDialog` |
-| 5 | `[Member 5 Name]` | `[Roll No. 5]` | Budgets, Reports & Java 2D Charts | `BudgetService`, `ReportService`, `BudgetsPanel`, `ReportsPanel`, `IncomeExpenseBarChart`, `CategoryPieChart`, `SpendingTrendChart` |
-| 6 | `[Member 6 Name]` | `[Roll No. 6]` | Testing, Docs & Presentation | `PaisaTrackTestSuite`, `README.md`, 8–10 Slide PPT, 4–5 Page Word Report, Demo Script |
+| 1 | Ankit Kumar | 2025UIT3150 | Project Planning & Requirements | Problem definition, scope, evaluation alignment, coordination |
+| 2 | Daksh Dhanda | 2025UIT3146 | Java Models & OOP Architecture | `Identifiable`, `CsvSerializable`, `FinancialRecord`, `Transaction`, `IncomeTransaction`, `ExpenseTransaction`, `Category`, `Budget`, `exception/` |
+| 3 | Ankit Singh | 2025UIT3128 | Transaction Management & Storage | `CsvUtils`, `AbstractCsvRepository`, `TransactionCsvRepository`, `TransactionService`, `CategoryService`, CSV Export |
+| 4 | Priyansh Ghunawat | 2025UIT3144 | GUI & Dashboard | `Theme`, `MainFrame`, `SidebarButton`, `RoundedPanel`, `SummaryCard`, `DashboardPanel`, `TransactionsPanel`, `TransactionDialog` |
+| 5 | Anuj Ruhal | 2025UIT3142 | Budgets, Reports & Java 2D Charts | `BudgetService`, `ReportService`, `BudgetsPanel`, `ReportsPanel`, `IncomeExpenseBarChart`, `CategoryPieChart`, `SpendingTrendChart` |
+| 6 | Tanish Malhotra | 2025UIT3340 | Testing, Docs & Presentation | `PaisaTrackTestSuite`, `README.md`, 8–10 Slide PPT, 4–5 Page Word Report, Demo Script |
 
 ---
 
