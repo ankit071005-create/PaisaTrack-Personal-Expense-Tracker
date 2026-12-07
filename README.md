@@ -191,3 +191,9 @@ All data is stored locally in the `data/` directory (created automatically on fi
 | 4 | `[Member 4]` | `[Roll No. 4]` | Main Swing Frame, Theme & Dashboard UI |
 | 5 | `[Member 5]` | `[Roll No. 5]` | Budgets, Reports & Java 2D Custom Charts |
 | 6 | `[Member 6]` | `[Roll No. 6]` | Automated Testing, Documentation, PPT & Demo Prep |
+
+---
+
+## GitHub Repository
+
+- **Repository URL:** https://github.com/ankit071005-create/PaisaTrack-Personal-Expense-Tracker
